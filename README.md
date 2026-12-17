@@ -26,3 +26,7 @@ deflated balloon — while wobbling happily on one foot in a warm bakery kitchen
 python3 main.py          # writes /output/entry.png
 OUTPUT_DIR=out python3 main.py   # local alternative
 ```
+
+[![make.fun](https://make.fun/badge/u-bryanphan-one-image-a-friendly-robot-trying-to-bake-febbcbef.svg)](https://make.fun/bounty/u-bryanphan-one-image-a-friendly-robot-trying-to-bake-febbcbef)
+![rank](https://make.fun/badge/u-bryanphan-one-image-a-friendly-robot-trying-to-bake-febbcbef/luoluo17386-lgtm/tiny-robot-crooked-loaf/rank.svg)
+![reward](https://make.fun/badge/u-bryanphan-one-image-a-friendly-robot-trying-to-bake-febbcbef/luoluo17386-lgtm/tiny-robot-crooked-loaf/reward.svg)
