@@ -1,0 +1,6 @@
+media-generation-*
+thumb-test.jpg
+entry.jpg
+transcripts.tar.gz
+output/
+__pycache__/
